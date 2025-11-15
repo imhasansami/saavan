@@ -1,0 +1,27 @@
+{
+  "1": {
+    "title": "Sunset Walk",
+    "desc": "A calm evening shot with warm tones."
+  },
+  "2": {
+    "title": "City Lights",
+    "desc": "Night view of the streets glowing in neon."
+  },
+  "3": {
+    "title": "Old Road",
+    "desc": "A dusty road leading nowhere."
+  },
+  "4": {
+    "title": "The Valley",
+    "desc": "Deep greens and mountain shadows."
+  },
+  "5": {
+    "title": "Ocean Breeze",
+    "desc": "Waves crashing against the shore under a clear sky."
+  }
+  ,
+  "6": {
+    "title": "Forest Path",
+    "desc": "A narrow trail winding through dense trees."
+  }
+}
