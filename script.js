@@ -1,3 +1,7 @@
+const popup = document.getElementById('popup');
+const popupImg = document.getElementById('popup-img');
+const downloadBtn = document.getElementById('download-btn');
+const closeBtn = document.querySelector('.popup .close');
 const container = document.getElementById("container");
 let i = 1;
 let meta = {};
@@ -40,10 +44,6 @@ function loadNextImage() {
 }
 
 // JS for popup
-const popup = document.getElementById('popup');
-const popupImg = document.getElementById('popup-img');
-const downloadBtn = document.getElementById('download-btn');
-const closeBtn = document.querySelector('.popup .close');
 
 document.body.addEventListener('click', e => {
   if (e.target.classList.contains('img')) {
